@@ -18,13 +18,12 @@ Windows 64bit／Direct3D 11／キーボード操作。
 
 旧体験版のセーブは読み込めます。保存形式104は54F以前では読めません。更新前にセーブと関連ファイルをバックアップしてください。体験版から製品版へのセーブ移行は非対応です。
 
-▼ [全シナリオを収録した製品版（有料・itch.io）](https://niwa-1999.itch.io/sigil-abyss)
 ▼ [公式サイト](https://sigil-abyss.pages.dev/)
 
 ## English
-[Download demo](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/). Beginner dungeon and three scenarios through Ancient Ruins B4. Dungeon scenery and updated first-person sword and shield visuals. Extract everything and run SigilAbyss_Demo.exe. Windows 64-bit / Direct3D 11 / keyboard. Japanese, English and Brazilian Portuguese (some untranslated text). Older demo saves load. Back up saves before updating. No demo-to-full transfer. [Full version on itch.io](https://niwa-1999.itch.io/sigil-abyss).
+[Download demo](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/). Beginner dungeon and three scenarios through Ancient Ruins B4. Dungeon scenery and updated first-person sword and shield visuals. Extract everything and run SigilAbyss_Demo.exe. Windows 64-bit / Direct3D 11 / keyboard. Japanese, English and Brazilian Portuguese (some untranslated text). Older demo saves load. Back up saves before updating. No demo-to-full transfer.
 
 ## Português (Brasil)
-[Baixe a demonstração](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/). Masmorra de iniciantes e três cenários até as Ruínas Antigas B4. Cenários de masmorra e melhorias na exibição da espada e do escudo em primeira pessoa. Extraia tudo e execute SigilAbyss_Demo.exe. Windows 64 bits / Direct3D 11 / teclado. Japonês, inglês e português brasileiro (alguns textos não traduzidos). Aceita dados antigos da demonstração. Faça backup antes de atualizar. Sem transferência para a versão completa. [Versão completa no itch.io](https://niwa-1999.itch.io/sigil-abyss).
+[Baixe a demonstração](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/). Masmorra de iniciantes e três cenários até as Ruínas Antigas B4. Cenários de masmorra e melhorias na exibição da espada e do escudo em primeira pessoa. Extraia tudo e execute SigilAbyss_Demo.exe. Windows 64 bits / Direct3D 11 / teclado. Japonês, inglês e português brasileiro (alguns textos não traduzidos). Aceita dados antigos da demonstração. Faça backup antes de atualizar. Sem transferência para a versão completa.
 
 Source code (zip / tar.gz) is not the playable game.
