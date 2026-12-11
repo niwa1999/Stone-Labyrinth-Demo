@@ -3,10 +3,10 @@
 3DダンジョンRPG『SIGIL ABYSS』。
 明かりを携えて迷宮へ潜り、敵と戦い、戦利品を持ち帰る冒険をお楽しみください。
 
-## 無料体験版55I
+## 無料体験版
 初心者迷宮と本編3シナリオ（バンシー篇・ヴァリアド篇・遺跡篇、遺跡B4まで）を収録。
 
-▼ [体験版のダウンロードページ](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/tag/demo-55I-scenery-20261106)
+▼ [体験版のダウンロードページ](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/)
 
 55Iでは、迷宮に崩落跡・野営跡・女神像などの小物を地形に合わせて配置しました。骨は単独でも見つかります。剣と盾の一人称表示も調整しました。
 
@@ -22,9 +22,9 @@ Windows 64bit／Direct3D 11／キーボード操作。
 ▼ [公式サイト](https://sigil-abyss.pages.dev/)
 
 ## English
-[Download demo 55I](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/tag/demo-55I-scenery-20261106). Beginner dungeon and three scenarios through Ancient Ruins B4. Dungeon scenery and updated first-person sword and shield visuals. Extract everything and run SigilAbyss_Demo.exe. Windows 64-bit / Direct3D 11 / keyboard. Japanese, English and Brazilian Portuguese (some untranslated text). Older demo saves load. Back up saves before updating. No demo-to-full transfer. [Full version on itch.io](https://niwa-1999.itch.io/sigil-abyss).
+[Download demo](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/). Beginner dungeon and three scenarios through Ancient Ruins B4. Dungeon scenery and updated first-person sword and shield visuals. Extract everything and run SigilAbyss_Demo.exe. Windows 64-bit / Direct3D 11 / keyboard. Japanese, English and Brazilian Portuguese (some untranslated text). Older demo saves load. Back up saves before updating. No demo-to-full transfer. [Full version on itch.io](https://niwa-1999.itch.io/sigil-abyss).
 
 ## Português (Brasil)
-[Baixe a demonstração 55I](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/tag/demo-55I-scenery-20261106). Masmorra de iniciantes e três cenários até as Ruínas Antigas B4. Cenários de masmorra e melhorias na exibição da espada e do escudo em primeira pessoa. Extraia tudo e execute SigilAbyss_Demo.exe. Windows 64 bits / Direct3D 11 / teclado. Japonês, inglês e português brasileiro (alguns textos não traduzidos). Aceita dados antigos da demonstração. Faça backup antes de atualizar. Sem transferência para a versão completa. [Versão completa no itch.io](https://niwa-1999.itch.io/sigil-abyss).
+[Baixe a demonstração](https://github.com/niwa1999/Stone-Labyrinth-Demo/releases/). Masmorra de iniciantes e três cenários até as Ruínas Antigas B4. Cenários de masmorra e melhorias na exibição da espada e do escudo em primeira pessoa. Extraia tudo e execute SigilAbyss_Demo.exe. Windows 64 bits / Direct3D 11 / teclado. Japonês, inglês e português brasileiro (alguns textos não traduzidos). Aceita dados antigos da demonstração. Faça backup antes de atualizar. Sem transferência para a versão completa. [Versão completa no itch.io](https://niwa-1999.itch.io/sigil-abyss).
 
 Source code (zip / tar.gz) is not the playable game.
